@@ -1,0 +1,2 @@
+# Script chạy bằng sh phải giữ LF, kể cả khi clone trên Windows.
+*.sh text eol=lf

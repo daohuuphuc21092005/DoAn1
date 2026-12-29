@@ -1,0 +1,71 @@
+# Kho tài liệu gốc. Trên Windows và macOS dòng này khớp cả data/.
+/Data/
+
+# Khóa và cấu hình riêng
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Dữ liệu riêng tư và câu hỏi test đã khóa
+/private/
+/evaluation/questions/test.jsonl
+/evaluation/questions/test.md
+
+# Dữ liệu xử lý, chỉ mục, sao lưu
+/artifacts/
+/storage/
+/indexes/
+*.faiss
+*.dump
+*.bak
+*.sql.gz
+
+# Mô hình và checkpoint
+/models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Thí nghiệm QLoRA: tập SFT và adapter
+/training/data/
+/training/outputs/
+
+# Log
+/logs/
+*.log
+
+# Claude Code: chỉ bỏ phần cá nhân; phần còn lại của .claude/ dùng chung
+/.claude/settings.local.json
+/.claude/hooks/*.log
+/.claude/worktrees/
+/CLAUDE.local.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+/frontend/dist/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
