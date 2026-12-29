@@ -13,7 +13,7 @@ git status --porcelain | grep -v '^ D'
 git diff HEAD -- <đường dẫn>
 ```
 
-Tệp mới chưa add không hiện trong `git diff`; đọc trực tiếp. Bỏ qua các tệp phiên bản cũ đang ở trạng thái đã xóa. Đọc cả hàm gọi và hàm được gọi, không chỉ phần thay đổi.
+Tệp mới chưa add không hiện trong `git diff`; đọc trực tiếp. Đọc cả hàm gọi và hàm được gọi, không chỉ phần thay đổi.
 
 ## Kiểm tra theo thứ tự hậu quả
 

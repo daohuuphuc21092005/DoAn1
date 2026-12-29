@@ -73,8 +73,9 @@ Quy tắc theo từng mảng nằm ở `.claude/rules/*.md`. Claude Code tự n�
 
 ## Không được làm
 
-- **Không `git add .`, `git add -A`, `git commit -a`.** Khoảng 780 tệp cũ đang bị xóa nhưng chưa commit, các lệnh này gom hết vào một commit. Chỉ add từng đường dẫn.
-- **Không `git restore .` hay `git checkout -- .`.** Thư mục `data/` cũ trùng tên với `Data/` trên Windows, tệp cũ sẽ trộn vào kho mới.
+- **Không `git add .`, `git add -A`, `git commit -a`.** Các lệnh này gom cả phần đang sửa dở của phiên khác và tệp riêng chưa nên đưa lên Git. Chỉ add từng đường dẫn.
+- **Không mở nhánh cũ trong thư mục này** (`main`, `verifier-security-eval-20261224`). Bản mới ở nhánh `feature/ban-moi`, không nối với lịch sử cũ. Các nhánh cũ có thư mục `data/`, trên Windows trùng với `Data/`, nên mở ra là PDF cũ trộn vào kho mới. Cần xem bản cũ thì dùng `git show dc3af80:<path>`; commit này chỉ có trên máy phát triển.
+- **Không `git restore .` hay `git checkout -- .`.** Mất phần đang sửa chưa commit.
 - **Không sửa, đổi tên, xóa tệp trong `Data/`.** Dữ liệu trích xuất và chỉ mục ghi ở nơi khác, không đưa vào Git.
 - **`artifacts/reviews/` là bản sửa OCR và quyết định quyền của người duyệt, không dựng lại được.** Không tự điền quyết định quyền thay người dùng. Không xóa, không ghi đè; thử nghiệm thì đặt `UTT_REVIEWS_DIR` và `UTT_CORPUS_DIR` sang thư mục tạm.
 - **Không gửi nội dung `Data/` tới dịch vụ ngoài** (Colab, Kaggle, dịch vụ OCR...) khi chưa có xác nhận quyền.

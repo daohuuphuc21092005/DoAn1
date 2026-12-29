@@ -1,6 +1,6 @@
 ---
 name: git-workflow
-description: Commit, branch, tag và .gitignore an toàn cho repo UTT, nơi 782 tệp cũ đang bị xóa chưa commit và Data/ rất lớn. Dùng trước mọi thao tác git ghi dữ liệu, khi nói "commit", "push", "tạo branch", "dọn repo".
+description: Commit, branch, tag và .gitignore an toàn cho repo UTT, nơi nhiều phiên sửa chung một thư mục và Data/ rất lớn. Dùng trước mọi thao tác git ghi dữ liệu, khi nói "commit", "push", "tạo branch", "dọn repo".
 ---
 
 # Git trong repo này
@@ -11,22 +11,17 @@ Commit, push, tag chỉ khi người dùng yêu cầu.
 
 ```bash
 git branch --show-current
-git status --porcelain | grep -v '^ D'     # thay đổi mới
-git status --porcelain | grep -c '^ D'     # tệp cũ đã xóa, chưa commit
+git status --short                         # có thể có phần của phiên khác, chỉ add tệp của mình
 git check-ignore -q Data/x.pdf && echo "Data đã được ignore" || echo "Data CHƯA được ignore"
 ```
 
-Khi `Data/` chưa được ignore hoặc còn tệp cũ ở trạng thái xóa: không dùng `git add .`, `git add -A`, `git commit -a`. Add từng đường dẫn rồi xem `git diff --cached --stat` trước khi commit.
+Không dùng `git add .`, `git add -A`, `git commit -a`. Add từng đường dẫn rồi xem `git diff --cached --stat` trước khi commit.
 
-Không dùng `git restore .`, `git checkout -- .`, `git reset --hard`, `git clean`. Thư mục `data/` cũ trùng tên với `Data/` trên Windows, và phần lớn việc mới chưa được commit nên không lấy lại được.
+Không dùng `git restore .`, `git checkout -- .`, `git reset --hard`, `git clean`: mất phần đang sửa chưa commit, kể cả của phiên khác.
 
-## Dọn trạng thái chuyển tiếp
+## Nhánh cũ
 
-Chỉ làm khi người dùng đồng ý, theo thứ tự:
-
-1. Commit riêng `.gitignore` mới (đã có trong thư mục làm việc, chặn `/Data/`, khóa, trọng số, cache).
-2. Tạo branch cho bản mới; đánh tag cho `dc3af80` để giữ mốc bản cũ.
-3. Ghi nhận việc xóa tệp cũ bằng một commit riêng: `git add -u`. Trước khi commit, xem `git diff --cached --name-status | cut -f1 | sort | uniq -c` để chắc không lẫn thay đổi khác.
+Từ 30/12/2026 bản mới ở nhánh `feature/ban-moi`, không nối với lịch sử cũ. Không mở `main` hay `verifier-security-eval-20261224` trong thư mục này: chúng ghi PDF cũ vào `Data/`. Xem bản cũ bằng `git show dc3af80:<path>`. Không đẩy nhánh cũ lên GitHub: nó mang theo 362 PDF.
 
 Trên Windows, `/Data/` cũng khớp `data/`. Đừng đặt mã nguồn hay cấu hình trong thư mục tên `data`.
 

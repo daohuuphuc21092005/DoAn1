@@ -92,7 +92,7 @@ Chỉ nạp khi Claude mở file liên quan (danh sách `paths` ở đầu mỗi
 
 Hook chỉ bảo vệ thao tác đi qua Claude Code. Muốn bảo vệ `main` thật sự, bật branch protection trên GitHub.
 
-**Việc cần làm một lần:** repo còn khoảng 780 tệp phiên bản cũ đã xóa nhưng chưa commit. Một người nên commit riêng việc xóa đó. Sau đó, `git_guard` tự nới các lệnh chặn chỉ dành cho giai đoạn này.
+**Đã làm ngày 30/12/2026:** bản mới chuyển sang nhánh `feature/ban-moi`, không còn các tệp phiên bản cũ. `git_guard` vì thế tự nới các lệnh chặn chỉ dành cho giai đoạn chuyển tiếp. Không mở `main` hay nhánh cũ trong thư mục này: chúng ghi PDF cũ vào `Data/`.
 
 ## 7. Thêm hoặc sửa hook
 

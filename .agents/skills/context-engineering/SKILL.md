@@ -12,7 +12,6 @@ Bốn file `doc/*.md` ngắn, đọc theo mục liên quan. Phần dễ làm tr�
 - `Data/`: hàng nghìn PDF. Không liệt kê hay đọc hàng loạt. Dùng `inventory.csv` để lọc, rồi mở đúng trang cần.
 - Commit `dc3af80`: tìm bằng `git grep -n <từ khóa> dc3af80 -- src`, rồi `git show dc3af80:<file> | sed -n 'a,bp'`.
 - Log, chỉ mục, kết quả đánh giá: in phần tổng hợp hoặc vài dòng lỗi, lưu bản đầy đủ ra file.
-- `git status`: hàng trăm dòng "đã xóa" từ phiên bản cũ. Lọc bằng `git status --porcelain | grep -v '^ D'`.
 
 Khi đang tinh chỉnh hệ thống, không đưa câu hỏi test vào ngữ cảnh, kể cả qua `grep` hay log.
 

@@ -72,8 +72,9 @@ $env:UTT_LLM_MODEL = 'C:/Users/daohu/models/qwen3-4b/Qwen_Qwen3-4B-Instruct-2507
 
 ## Bẫy trong repo này
 
-- **Không chạy `git add .`, `git add -A` hay `git commit -a`.** Khoảng 780 tệp của phiên bản cũ đang ở trạng thái "đã xóa" chưa commit; các lệnh này gom hết việc xóa vào một commit. `.gitignore` mới đã chặn `Data/`. Chỉ add từng đường dẫn cụ thể. Dữ liệu gốc, chỉ mục, log và khóa dịch vụ không đưa vào Git.
-- **Không khôi phục hàng loạt** (`git restore .`, `git checkout -- .`). Phiên bản cũ có thư mục `data/`, trên Windows trùng với `Data/`, nên tệp cũ sẽ trộn vào kho mới.
+- **Không chạy `git add .`, `git add -A` hay `git commit -a`.** Các lệnh này gom cả phần đang sửa dở của phiên khác và tệp riêng chưa nên đưa lên Git. Chỉ add từng đường dẫn cụ thể. Dữ liệu gốc, chỉ mục, log và khóa dịch vụ không đưa vào Git.
+- **Không mở nhánh cũ trong thư mục này** (`main`, `verifier-security-eval-20261224`). Bản mới ở nhánh `feature/ban-moi`, không nối với lịch sử cũ. Các nhánh cũ có thư mục `data/`, trên Windows trùng với `Data/`, nên mở ra là PDF cũ trộn vào kho mới. Cần xem bản cũ thì dùng `git show dc3af80:<path>`; commit này chỉ có trên máy phát triển.
+- **Không khôi phục hàng loạt** (`git restore .`, `git checkout -- .`): mất phần đang sửa chưa commit.
 - **`Data/` là bản gốc, chỉ đọc.** Không sửa, đổi tên hay xóa tệp trong đó. Dữ liệu trích xuất và chỉ mục ghi ở nơi khác.
 - **`artifacts/reviews/` là bản sửa OCR và quyết định quyền của người duyệt, không dựng lại được.** Không tự điền quyết định quyền thay người dùng. Không xóa, không ghi đè; thử nghiệm thì đặt `UTT_REVIEWS_DIR` và `UTT_CORPUS_DIR` sang thư mục tạm.
 - **Đường dẫn dài.** Hơn 10 tệp trong `Data/` có đường dẫn từ 260 ký tự trở lên. Python chỉ mở được chúng qua tiền tố `\\?\` và đường dẫn tuyệt đối; công cụ của Git Bash (`find`, `du`) cắt cụt tên. Đếm tệp bằng skill `data-quality-validation`; kho đang thay đổi nên số trong `doc/project.md` có thể đã cũ.
