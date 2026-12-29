@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UTT Research AI</title>
+<link rel="icon" type="image/png" href="../assets/utt-favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="review.js" defer></script>
+<script src="access.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <button id="menu" class="icon mobile" aria-label="Mở menu" aria-controls="sidebar" aria-expanded="false">☰</button>
+  <a class="logo" href="#" data-go="home" aria-label="UTT Research AI, về trang tổng quan">
+    <img src="../assets/utt-logo.webp" width="542" height="128" alt="University of Transport Technology">
+  </a>
+  <div class="brand">UTT Research AI<small>Trường Đại học Công nghệ GTVT</small></div>
+  <div class="headright">
+    <span class="demo">Demo tương tác</span>
+    <button class="icon" id="theme" aria-label="Giao diện tối" aria-pressed="false">☾</button>
+    <button class="icon" id="help" aria-label="Hướng dẫn">?</button>
+    <button class="avatar" id="profile" aria-label="Hồ sơ"></button>
+  </div>
+</header>
+<div class="shell">
+  <aside id="sidebar">
+    <div class="side-brand">UTT Research AI</div>
+    <button class="new" data-go="chat" data-new>＋ &nbsp; Trò chuyện mới</button>
+    <nav id="nav" aria-label="Điều hướng chính"></nav>
+    <div class="bottom">Không gian nghiên cứu thử nghiệm</div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="scrim" hidden></div>
+<dialog id="modal" aria-labelledby="modal-title"></dialog>
+</body>
+</html>
