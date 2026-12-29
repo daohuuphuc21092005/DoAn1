@@ -1,0 +1,26 @@
+{"split": "tune", "question": "Công bố một bài báo trên tạp chí thuộc danh mục ISI được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [19], "expect": "750"}
+{"split": "tune", "question": "Phản biện một bài báo cho tạp chí quốc tế thuộc danh mục Scopus được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [19], "expect": "70"}
+{"split": "tune", "question": "Báo cáo có phản biện tại hội thảo khoa học quốc gia được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [21], "expect": "200"}
+{"split": "tune", "question": "Thực hiện đề tài nghiên cứu khoa học cấp trường được quy đổi bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [17], "expect": "150"}
+{"split": "tune", "question": "Biên soạn giáo trình sau đại học được tính bao nhiêu giờ chuẩn cho một tín chỉ?", "title": "Quy dinh KHCN 2021(2)", "pages": [20], "expect": "200"}
+{"split": "tune", "question": "Nhóm có 02 tác giả thì chủ trì chính được hưởng bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [22], "expect": "2/3"}
+{"split": "tune", "question": "Chủ tịch hội đồng chấm luận văn thạc sĩ được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [21], "expect": "30"}
+{"split": "tune", "question": "Đạt giải nhì cuộc thi sáng tạo kỹ thuật cấp Quốc gia được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [18], "expect": "1200"}
+{"split": "tune", "question": "Công bố bài báo trên tạp chí Scopus được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [19], "expect": "500"}
+{"split": "tune", "question": "Biên tập bài báo của tạp chí quốc tế thuộc danh mục ISI được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [20], "expect": "200"}
+{"split": "tune", "question": "Báo cáo không có phản biện tại hội nghị khoa học quốc tế được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [21], "expect": "150"}
+{"split": "tune", "question": "Thực hiện đề tài khoa học và công nghệ cấp Bộ được quy đổi bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [17], "expect": "750"}
+{"split": "tune", "question": "Biên soạn sách chuyên khảo được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [20], "expect": "500"}
+{"split": "tune", "question": "Nhóm có 5 tác giả thì chủ trì chính được hưởng bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [22], "expect": "1/3"}
+{"split": "tune", "question": "Thư ký hội đồng chấm luận án tiến sĩ được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [21], "expect": "50"}
+{"split": "tune", "question": "Giảng viên hướng dẫn một đề tài nghiên cứu khoa học của sinh viên được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [18], "expect": "100"}
+{"split": "check", "question": "Đăng bài trên tạp chí khoa học của Trường Đại học Công nghệ GTVT được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [19], "expect": "180"}
+{"split": "check", "question": "Sản phẩm được cấp bằng sáng chế theo chuẩn Mỹ được quy đổi bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [20], "expect": "1000"}
+{"split": "check", "question": "Đạt giải ba cuộc thi sáng tạo kỹ thuật cấp Bộ được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [18], "expect": "300"}
+{"split": "check", "question": "Thư ký hội đồng nghiệm thu giáo trình cấp Trường được tính bao nhiêu giờ chuẩn cho mỗi tín chỉ?", "title": "Quy dinh KHCN 2021(2)", "pages": [20], "expect": "20"}
+{"split": "check", "question": "Chủ tịch hội đồng nghiệm thu đề tài nghiên cứu khoa học cấp trường được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [17], "expect": "15"}
+{"split": "check", "question": "Thực hiện đề tài khoa học và công nghệ cấp Nhà nước được quy đổi bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [18], "expect": "1500"}
+{"split": "check", "question": "Hướng dẫn sinh viên đạt giải nhì cuộc thi nghiên cứu khoa học cấp Bộ được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [19], "expect": "250"}
+{"split": "check", "question": "Báo cáo tại hội thảo chuyên ngành cấp Bộ môn được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [21], "expect": "30"}
+{"split": "check", "question": "Nhận xét tóm tắt luận án tiến sĩ được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [21], "expect": "20"}
+{"split": "check", "question": "Tham gia xây dựng một chương trình đào tạo được tính bao nhiêu giờ chuẩn?", "title": "Quy dinh KHCN 2021(2)", "pages": [20], "expect": "300"}

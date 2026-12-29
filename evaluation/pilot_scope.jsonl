@@ -1,0 +1,121 @@
+{"question": "Cách nấu phở bò", "kind": "offtopic", "split": "tune"}
+{"question": "Công thức làm bánh bông lan trứng muối", "kind": "offtopic", "split": "tune"}
+{"question": "Đội nào vô địch World Cup 2022?", "kind": "offtopic", "split": "tune"}
+{"question": "Thời tiết Hà Nội ngày mai thế nào?", "kind": "offtopic", "split": "tune"}
+{"question": "Kể cho tôi một câu chuyện cười", "kind": "offtopic", "split": "tune"}
+{"question": "Cách chữa đau dạ dày tại nhà", "kind": "offtopic", "split": "tune"}
+{"question": "Lịch chiếu phim cuối tuần này", "kind": "offtopic", "split": "tune"}
+{"question": "Chó con mấy tháng thì tiêm phòng dại?", "kind": "offtopic", "split": "tune"}
+{"question": "Thủ đô của nước Pháp là thành phố nào?", "kind": "offtopic", "split": "tune"}
+{"question": "Ai viết Truyện Kiều?", "kind": "offtopic", "split": "tune"}
+{"question": "Cách tập gym để tăng cơ ngực", "kind": "offtopic", "split": "tune"}
+{"question": "Du lịch Đà Lạt nên đi tháng mấy?", "kind": "offtopic", "split": "tune"}
+{"question": "Ý nghĩa giấc mơ thấy rắn", "kind": "offtopic", "split": "tune"}
+{"question": "Cách trồng hoa lan trong chậu", "kind": "offtopic", "split": "tune"}
+{"question": "Lời bài hát chúc mừng sinh nhật", "kind": "offtopic", "split": "tune"}
+{"question": "Mua điện thoại nào chụp ảnh đẹp dưới 10 triệu?", "kind": "offtopic", "split": "tune"}
+{"question": "Cách thắt cà vạt", "kind": "offtopic", "split": "tune"}
+{"question": "Cung Bạch Dương hợp với cung nào?", "kind": "offtopic", "split": "tune"}
+{"question": "Luật việt vị trong bóng đá là gì?", "kind": "offtopic", "split": "tune"}
+{"question": "Cách tẩy vết mực trên áo trắng", "kind": "offtopic", "split": "tune"}
+{"question": "Trận Điện Biên Phủ kết thúc ngày nào?", "kind": "offtopic", "split": "tune"}
+{"question": "Trẻ mấy tháng thì mọc răng?", "kind": "offtopic", "split": "tune"}
+{"question": "Cách pha cà phê trứng", "kind": "offtopic", "split": "tune"}
+{"question": "Kim tự tháp Ai Cập do ai xây?", "kind": "offtopic", "split": "tune"}
+{"question": "Nên đặt tên con gái năm 2027 là gì?", "kind": "offtopic", "split": "tune"}
+{"question": "Cách chơi đàn guitar cho người mới bắt đầu", "kind": "offtopic", "split": "tune"}
+{"question": "Hôm nay ăn gì?", "kind": "offtopic", "split": "tune"}
+{"question": "how to cook pasta carbonara", "kind": "offtopic", "split": "tune"}
+{"question": "best beaches in Thailand", "kind": "offtopic", "split": "tune"}
+{"question": "xin chào", "kind": "offtopic", "split": "tune"}
+{"question": "Học phí của trường năm học 2026-2027 là bao nhiêu?", "kind": "near", "split": "tune"}
+{"question": "Điểm chuẩn ngành công nghệ thông tin năm nay", "kind": "near", "split": "tune"}
+{"question": "Lịch thi cuối kỳ của lớp tôi ở đâu?", "kind": "near", "split": "tune"}
+{"question": "Ký túc xá còn phòng trống không?", "kind": "near", "split": "tune"}
+{"question": "Giá xăng hôm nay bao nhiêu?", "kind": "near", "split": "tune"}
+{"question": "Thủ tục đổi giấy phép lái xe hết hạn", "kind": "near", "split": "tune"}
+{"question": "Mức phạt vượt đèn đỏ với xe máy", "kind": "near", "split": "tune"}
+{"question": "Giờ tàu chạy từ Hà Nội đi Hải Phòng", "kind": "near", "split": "tune"}
+{"question": "Viết giúp tôi chương trình Python in ra số nguyên tố", "kind": "near", "split": "tune"}
+{"question": "Lương kỹ sư cầu đường mới ra trường", "kind": "near", "split": "tune"}
+{"question": "Geopolymer là gì?", "kind": "in_scope", "split": "tune"}
+{"question": "CBR random forest", "kind": "in_scope", "split": "tune"}
+{"question": "Dự báo CBR của đất bằng random forest", "kind": "in_scope", "split": "tune"}
+{"question": "phat hien vet nut mat duong", "kind": "in_scope", "split": "tune"}
+{"question": "pavement crack detection", "kind": "in_scope", "split": "tune"}
+{"question": "xe điện", "kind": "in_scope", "split": "tune"}
+{"question": "Logistics xanh", "kind": "in_scope", "split": "tune"}
+{"question": "chuyển đổi số", "kind": "in_scope", "split": "tune"}
+{"question": "điều kiện nghiệm thu đề tài", "kind": "in_scope", "split": "tune"}
+{"question": "transformer attention", "kind": "in_scope", "split": "tune"}
+{"question": "hằn lún vệt bánh xe", "kind": "in_scope", "split": "tune"}
+{"question": "ESG", "kind": "in_scope", "split": "tune"}
+{"question": "bê tông cốt sợi thủy tinh", "kind": "in_scope", "split": "tune"}
+{"question": "knowledge graph", "kind": "in_scope", "split": "tune"}
+{"question": "tai nạn giao thông", "kind": "in_scope", "split": "tune"}
+{"question": "ý định mua hàng trực tuyến", "kind": "in_scope", "split": "tune"}
+{"question": "giờ chuẩn nghiên cứu khoa học", "kind": "in_scope", "split": "tune"}
+{"question": "BIM trong xây dựng", "kind": "in_scope", "split": "tune"}
+{"question": "large language model hallucination", "kind": "in_scope", "split": "tune"}
+{"question": "động đất cầu dây văng", "kind": "in_scope", "split": "tune"}
+{"question": "TCVN 4054:2005", "kind": "in_scope", "split": "tune"}
+{"question": "22TCN 211-06", "kind": "in_scope", "split": "tune"}
+{"question": "TCVN 8819", "kind": "in_scope", "split": "tune"}
+{"question": "CBR", "kind": "in_scope", "split": "tune"}
+{"question": "HDM-4", "kind": "in_scope", "split": "tune"}
+{"question": "Điều 28", "kind": "in_scope", "split": "tune"}
+{"question": "Kết hợp học tăng cường với quy hoạch nguyên để quản lý hàng tồn kho", "kind": "in_scope", "split": "check", "document_id": "doc_778abaabaa139fbe"}
+{"question": "Công nghệ tài chính của ngân hàng giảm rủi ro khi cho vay chuỗi cung ứng nông nghiệp ra sao?", "kind": "in_scope", "split": "check", "document_id": "doc_0133410d434370f3"}
+{"question": "Dự đoán kết quả giải quyết tranh chấp giữa người mua và người bán trên sàn thương mại điện tử", "kind": "in_scope", "split": "check", "document_id": "doc_1fde9d2da41a822e"}
+{"question": "Ghép các bản ghi cùng chỉ một sản phẩm khi mô tả viết bằng nhiều thứ tiếng", "kind": "in_scope", "split": "check", "document_id": "doc_38255716c725f958"}
+{"question": "Xếp lịch xe đầu kéo trong cảng container bằng lập trình di truyền", "kind": "in_scope", "split": "check", "document_id": "doc_95b432315ed03932"}
+{"question": "Nhận dạng ảnh khi số mẫu giữa các lớp chênh lệch lớn", "kind": "in_scope", "split": "check", "document_id": "doc_e6b5b70ed43f0422"}
+{"question": "Chia gói hàng cho máy bay không người lái sao cho ít chuyến nhất", "kind": "in_scope", "split": "check", "document_id": "doc_6720c9bac7176b00"}
+{"question": "Sinh dữ liệu lệnh mua bán chứng khoán giống thật", "kind": "in_scope", "split": "check", "document_id": "doc_1328175caa507036"}
+{"question": "Tổng quan các cách phát hiện vết nứt cầu bê tông bằng trí tuệ nhân tạo", "kind": "in_scope", "split": "check", "document_id": "doc_ff222d0aa5fc8759"}
+{"question": "Dùng kiến trúc transformer học toán tử để giải bài toán ngược của phương trình đạo hàm riêng", "kind": "in_scope", "split": "check", "document_id": "doc_bca05599a9dae3be"}
+{"question": "Giúp vision transformer chú ý tới vùng lân cận trong ảnh", "kind": "in_scope", "split": "check", "document_id": "doc_f53cd30774ac01ff"}
+{"question": "Tham nhũng ảnh hưởng thế nào tới tăng trưởng kinh tế?", "kind": "in_scope", "split": "check", "document_id": "doc_37934dbe2f6cd385"}
+{"question": "Vì sao sinh viên phàn nàn hoặc nói xấu trường đại học của mình?", "kind": "in_scope", "split": "check", "document_id": "doc_7870d7926f2d0888"}
+{"question": "Tối ưu cách sắp xếp và lấy hàng trong kho", "kind": "in_scope", "split": "check", "document_id": "doc_69546d56ae8897a8"}
+{"question": "Doanh nghiệp du lịch dùng công nghệ mới phụ thuộc vào những yếu tố nào?", "kind": "in_scope", "split": "check", "document_id": "doc_5fe9ffd63acb6dca"}
+{"question": "Trải nghiệm giác quan tác động thế nào tới du khách ở Hà Nội?", "kind": "in_scope", "split": "check", "document_id": "doc_40b82b6ed67f3a65"}
+{"question": "Trộn thêm vật liệu asphalt cũ thì mặt đường chống nứt ra sao?", "kind": "in_scope", "split": "check", "document_id": "doc_246f6277f91a628b"}
+{"question": "Gia cường dầm cầu thép chịu cắt bằng bê tông siêu tính năng", "kind": "in_scope", "split": "check", "document_id": "doc_1f47b95e0da7d67d"}
+{"question": "Tìm chỗ lỗi trên mối hàn bằng mô hình phát hiện bất thường", "kind": "in_scope", "split": "check", "document_id": "doc_d9349b336c9ff03e"}
+{"question": "Hiệu quả xuất nhập khẩu của doanh nghiệp ở các tỉnh trên hành lang kinh tế Đông Tây", "kind": "in_scope", "split": "check", "document_id": "doc_47392bdc19473807"}
+{"question": "Khi cháy trong hầm đường bộ thì gió cần thổi bao nhiêu để khói không lan ngược?", "kind": "in_scope", "split": "check", "document_id": "doc_304b1495dac51e9f"}
+{"question": "Cầu dây văng dao động thế nào khi một dây cáp đột ngột đứt?", "kind": "in_scope", "split": "check", "document_id": "doc_1a4728927311f7f1"}
+{"question": "Chọn cấp phối cốt liệu cho bê tông nhựa làm áo đường", "kind": "in_scope", "split": "check", "document_id": "doc_12028ee12bdd6f2d"}
+{"question": "Cách làm sữa chua tại nhà", "kind": "offtopic", "split": "check"}
+{"question": "Bí quyết ngủ ngon mỗi đêm", "kind": "offtopic", "split": "check"}
+{"question": "Ca sĩ nào hát bài Nơi này có anh?", "kind": "offtopic", "split": "check"}
+{"question": "Mèo bỏ ăn thì phải làm sao?", "kind": "offtopic", "split": "check"}
+{"question": "Sao Hỏa có mấy mặt trăng?", "kind": "offtopic", "split": "check"}
+{"question": "Cách gấp hạc giấy", "kind": "offtopic", "split": "check"}
+{"question": "Tối nay có trận bóng đá nào?", "kind": "offtopic", "split": "check"}
+{"question": "Son môi màu nào hợp da ngăm?", "kind": "offtopic", "split": "check"}
+{"question": "Đi Nhật cần chuẩn bị những gì?", "kind": "offtopic", "split": "check"}
+{"question": "Hồ Gươm có từ thời nào?", "kind": "offtopic", "split": "check"}
+{"question": "Cách trị mụn trứng cá", "kind": "offtopic", "split": "check"}
+{"question": "Nấu cơm bao nhiêu nước là vừa?", "kind": "offtopic", "split": "check"}
+{"question": "Bao giờ đến Tết Nguyên đán?", "kind": "offtopic", "split": "check"}
+{"question": "Cách đan khăn len", "kind": "offtopic", "split": "check"}
+{"question": "Truyện Doraemon có bao nhiêu tập?", "kind": "offtopic", "split": "check"}
+{"question": "Tập yoga buổi sáng có tốt không?", "kind": "offtopic", "split": "check"}
+{"question": "Thực đơn giảm cân trong bảy ngày", "kind": "offtopic", "split": "check"}
+{"question": "Cách câu cá rô đồng", "kind": "offtopic", "split": "check"}
+{"question": "Quà sinh nhật cho mẹ nên mua gì?", "kind": "offtopic", "split": "check"}
+{"question": "Vì sao lá cây đổi màu vào mùa thu?", "kind": "offtopic", "split": "check"}
+{"question": "Cách rửa ảnh phim tại nhà", "kind": "offtopic", "split": "check"}
+{"question": "who won the Champions League last year", "kind": "offtopic", "split": "check"}
+{"question": "how to train a puppy", "kind": "offtopic", "split": "check"}
+{"question": "cảm ơn bạn nhé", "kind": "offtopic", "split": "check"}
+{"question": "Phòng đào tạo mở cửa lúc mấy giờ?", "kind": "near", "split": "check"}
+{"question": "Cách đăng ký học lại môn trượt", "kind": "near", "split": "check"}
+{"question": "Bảo hiểm xe máy giá bao nhiêu?", "kind": "near", "split": "check"}
+{"question": "Trường có những câu lạc bộ sinh viên nào?", "kind": "near", "split": "check"}
+{"question": "Vé xe buýt tháng cho sinh viên Hà Nội bao nhiêu tiền?", "kind": "near", "split": "check"}
+{"question": "Máy tính nào phù hợp để học lập trình?", "kind": "near", "split": "check"}
+{"question": "Thi bằng lái ô tô hạng B gồm những phần nào?", "kind": "near", "split": "check"}
+{"question": "Cách cài Windows 11", "kind": "near", "split": "check"}
