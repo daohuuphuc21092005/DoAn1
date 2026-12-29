@@ -42,6 +42,7 @@ $env:PYTHONUTF8 = '1'   # đường dẫn và nội dung có dấu tiếng Việ
 & $py -m backend.app                       # http://127.0.0.1:8000; dựng lại kho thì khởi động lại
 & $py -m evaluation.answers --kind regulation   # hỏi thử web đang chạy, lưu câu trả lời vào artifacts/answers/ để người chấm
 & $py -m evaluation.answers --kind table        # như trên với câu về bảng giờ chuẩn, tự đối chiếu con số
+& $py -m evaluation.review make --split dev      # phiếu để người duyệt chấm câu hỏi; ghi kết quả bằng `apply`, xem doc/huong-dan-duyet.md
 & $py -m pytest --basetemp="$env:TEMP/utt-pytest"                    # toàn bộ test
 & $py -m pytest --basetemp="$env:TEMP/utt-pytest" tests/test_api.py -k ten_test
 & $py -m ruff check .

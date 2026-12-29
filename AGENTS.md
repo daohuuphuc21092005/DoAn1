@@ -39,6 +39,7 @@ $py = 'C:/Users/daohu/anaconda3/envs/llm/python.exe'
 & $py -m backend.app                       # http://127.0.0.1:8000
 & $py -m evaluation.answers --kind regulation   # hỏi thử web đang chạy, lưu câu trả lời vào artifacts/answers/ để người chấm
 & $py -m evaluation.answers --kind table        # như trên với câu về bảng giờ chuẩn, tự đối chiếu con số
+& $py -m evaluation.review make --split dev      # phiếu để người duyệt chấm câu hỏi; ghi kết quả bằng `apply`, xem doc/huong-dan-duyet.md
 & $py -m pytest --basetemp="$env:TEMP/utt-pytest"
 & $py -m ruff check .
 & $py -m ruff format backend evaluation generation ingestion retrieval tests

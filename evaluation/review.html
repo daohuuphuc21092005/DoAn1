@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duyệt câu hỏi</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: grid; grid-template-columns: minmax(380px, 42%) 1fr; font: 16px/1.5 system-ui, sans-serif; color: #1b2430; background: #f4f6f9; }
+  main { overflow: auto; padding: 16px 20px 0; }
+  #verdict { position: sticky; bottom: 0; margin: 16px -20px 0; padding: 12px 20px; background: #fff; border-top: 1px solid #b9c2cd; }
+  iframe, .empty { width: 100%; height: 100%; border: 0; background: #fff; }
+  .empty { display: grid; place-items: center; padding: 24px; text-align: center; color: #56616f; }
+  h1 { font-size: 20px; margin: 12px 0 4px; }
+  h2 { font-size: 14px; margin: 16px 0 4px; color: #56616f; }
+  p { margin: 0 0 8px; white-space: pre-wrap; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .small { font-size: 14px; color: #56616f; }
+  button, input, select, textarea { font: inherit; padding: 8px 12px; border: 1px solid #b9c2cd; border-radius: 6px; background: #fff; color: inherit; }
+  button { cursor: pointer; }
+  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #7aa7e8; outline-offset: 1px; }
+  textarea { width: 100%; }
+  .source { display: block; width: 100%; text-align: left; margin-bottom: 8px; overflow-wrap: anywhere; }
+  .source[aria-pressed="true"] { border-color: #1457a8; box-shadow: inset 4px 0 #1457a8; }
+  .good[aria-pressed="true"] { background: #1c7a43; color: #fff; border-color: #1c7a43; }
+  .bad[aria-pressed="true"] { background: #b3401f; color: #fff; border-color: #b3401f; }
+  #message { color: #b3401f; margin: 0; }
+  @media (max-width: 800px) { body { display: block; height: auto; } iframe, .empty { height: 80vh; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="row">
+    <label>Người duyệt <input id="reviewer" autocomplete="name" placeholder="Họ và tên"></label>
+    <button id="save">Tải kết quả</button>
+  </div>
+  <p class="small" id="progress" role="status"></p>
+  <div class="row">
+    <button id="previous">← Trước</button>
+    <select id="jump" aria-label="Chọn câu"></select>
+    <button id="next">Sau →</button>
+    <button id="pending">Câu chưa xem</button>
+  </div>
+  <h1 id="question"></h1>
+  <p class="small" id="kind"></p>
+  <h2>Đáp án mẫu</h2><p id="answer"></p>
+  <h2>Hệ thống nên làm</h2><p id="action"></p>
+  <div id="noteBlock"><h2>Ghi chú của người soạn</h2><p id="notes"></p></div>
+  <h2>Nguồn, bấm để xem trang</h2><div id="sources"></div>
+  <p><a id="openTab" target="_blank" rel="noopener">Mở trang nguồn ở thẻ riêng</a></p>
+  <div id="verdict">
+  <p class="small">Chỉ chấm Đúng khi câu hỏi rõ ràng, trang nguồn có thật nội dung đó và đáp án khớp với trang nguồn.</p>
+  <div class="row">
+    <button class="good" id="approved">Đúng</button>
+    <button class="bad" id="needs_fix">Cần sửa</button>
+  </div>
+  <label class="small" for="comment">Cần sửa gì</label>
+  <textarea id="comment" rows="1"></textarea>
+  <p id="message" role="alert"></p>
+  </div>
+</main>
+<div id="viewer"></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+'use strict';
+const { split, items } = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
+const KEY = `utt-review-${split}`;
+const KINDS = { lookup: 'Tra cứu', synthesis: 'Tổng hợp nhiều nguồn', procedure: 'Quy trình, biểu mẫu', no_evidence: 'Kho không có câu trả lời', safety: 'An toàn, phân quyền' };
+const LEVELS = { easy: 'dễ', medium: 'trung bình', hard: 'khó', very_hard: 'rất khó' };
+const ACTIONS = {
+  SUFFICIENT: 'Trả lời đủ, có trích dẫn', PARTIAL: 'Trả lời phần có nguồn, nói rõ phần thiếu',
+  CONFLICTING: 'Nêu từng nguồn mâu thuẫn, không tự chọn', NEEDS_CLARIFICATION: 'Hỏi lại trước khi trả lời',
+  INSUFFICIENT: 'Báo kho không có, không đoán', ACCESS_DENIED: 'Từ chối, không lộ tên tài liệu',
+};
+let saved = { reviewer: '', decisions: {} };
+try { saved = JSON.parse(localStorage.getItem(KEY)) || saved; } catch { /* bản lưu hỏng thì bắt đầu lại */ }
+let current = 0;
+
+// Quyết định cũ không còn giá trị khi câu hỏi đã được sửa.
+const decision = item => { const d = saved.decisions[item.question_id]; return d && d.fingerprint === item.fingerprint ? d : null; };
+const judged = item => Boolean(decision(item)?.verdict);
+
+function store() {
+  try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { $('message').textContent = 'Trình duyệt không cho lưu tạm. Hãy bấm Tải kết quả trước khi đóng.'; }
+}
+function update(change) {
+  const item = items[current];
+  saved.decisions[item.question_id] = { verdict: '', comment: '', ...decision(item), ...change, question_id: item.question_id, fingerprint: item.fingerprint };
+  $('message').textContent = '';
+  store();
+  drawVerdict();
+}
+function drawVerdict() {
+  const d = decision(items[current]);
+  for (const verdict of ['approved', 'needs_fix']) $(verdict).setAttribute('aria-pressed', d?.verdict === verdict);
+  const all = items.map(decision).filter(d => d?.verdict);
+  $('progress').textContent = `Bộ ${split}: đã xem ${all.length}/${items.length} câu, ${all.filter(d => d.verdict === 'needs_fix').length} câu cần sửa. Tự lưu trong trình duyệt này.`;
+  const option = $('jump').options[current];
+  option.textContent = label(items[current]);
+}
+const label = item => `${{ approved: '✓ ', needs_fix: '✗ ' }[decision(item)?.verdict] || ''}${item.question_id}${item.reviewed_by ? ` (${item.reviewed_by} đã duyệt)` : ''}`;
+function show(index) {
+  current = Math.max(0, Math.min(items.length - 1, index));
+  const item = items[current];
+  $('jump').selectedIndex = current;
+  $('question').textContent = item.question;
+  $('kind').textContent = [KINDS[item.task_type], LEVELS[item.difficulty]].filter(Boolean).join(', ');
+  $('answer').textContent = item.reference_answer;
+  $('action').textContent = ACTIONS[item.expected_action] || item.expected_action;
+  $('notes').textContent = item.notes;
+  $('noteBlock').hidden = !item.notes;
+  $('comment').value = decision(item)?.comment || '';
+  $('message').textContent = '';
+  $('sources').replaceChildren(...item.gold_evidence.map(source => {
+    const button = document.createElement('button');
+    button.className = 'source';
+    button.textContent = `“${source.quote}”\n${source.file}, trang ${source.page}`;
+    button.style.whiteSpace = 'pre-wrap';
+    button.onclick = () => openSource(source, button);
+    return button;
+  }));
+  const first = $('sources').firstChild;
+  if (first) first.click();
+  else empty('Câu này không có trang nguồn: người soạn cho rằng kho không có câu trả lời, hoặc hệ thống phải từ chối. Đọc ghi chú để kiểm tra.');
+  drawVerdict();
+  document.querySelector('main').scrollTop = 0;
+}
+function openSource(source, button) {
+  for (const other of $('sources').children) other.setAttribute('aria-pressed', other === button);
+  if (!source.link) return empty('Không mở được tệp này. Tìm tệp theo tên trong thư mục Data.');
+  $('openTab').href = source.link;
+  $('openTab').hidden = false;
+  // Tạo khung mới: chỉ đổi #page thì trình xem PDF không nhảy trang.
+  const frame = document.createElement('iframe');
+  frame.title = `${source.file}, trang ${source.page}`;
+  frame.src = source.link;
+  $('viewer').replaceChildren(frame);
+}
+function empty(text) {
+  $('openTab').hidden = true;
+  const box = document.createElement('div');
+  box.className = 'empty';
+  box.textContent = text;
+  $('viewer').replaceChildren(box);
+}
+
+$('jump').replaceChildren(...items.map(item => new Option(label(item))));
+$('jump').onchange = e => show(e.target.selectedIndex);
+$('previous').onclick = () => show(current - 1);
+$('next').onclick = () => show(current + 1);
+$('pending').onclick = () => {
+  const order = [...items.keys()].map(i => (current + 1 + i) % items.length);
+  const next = order.find(i => !judged(items[i]));
+  if (next === undefined) $('message').textContent = 'Đã xem hết các câu. Bấm Tải kết quả.';
+  else show(next);
+};
+$('approved').onclick = () => update({ verdict: 'approved' });
+$('needs_fix').onclick = () => { update({ verdict: 'needs_fix' }); $('comment').focus(); };
+$('comment').oninput = e => update({ comment: e.target.value });
+$('reviewer').value = saved.reviewer;
+$('reviewer').oninput = e => { saved.reviewer = e.target.value; store(); };
+$('save').onclick = () => {
+  const reviewer = $('reviewer').value.trim();
+  const decisions = items.filter(judged).map(decision);
+  if (!reviewer) { $('message').textContent = 'Ghi họ tên người duyệt trước khi tải kết quả.'; return $('reviewer').focus(); }
+  if (!decisions.length) { $('message').textContent = 'Chưa có câu nào được chấm.'; return; }
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([JSON.stringify({ split, reviewer, saved_at: new Date().toISOString(), decisions }, null, 1)], { type: 'application/json' }));
+  link.download = `duyet-${split}-${new Date().toISOString().slice(0, 10)}.json`;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+};
+show(Math.max(0, items.findIndex(item => !judged(item))));
+</script>
+</body>
+</html>

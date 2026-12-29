@@ -118,7 +118,7 @@ Mã nguồn; cấu hình chạy và hướng dẫn; danh mục dữ liệu/phiê
 Nếu OCR hoặc kiểm duyệt chậm: giảm số tài liệu lập chỉ mục và công bố rõ độ bao phủ.
 
 ## 9. Cần xác nhận
-- [ ] Kho tài liệu được phép dùng và chia sẻ đến đâu (gồm cả đưa lên Colab/Kaggle để lập chỉ mục)?
+- [ ] Kho tài liệu được phép dùng và chia sẻ đến đâu (gồm cả đưa lên Colab/Kaggle để lập chỉ mục)? Ngày 30/12/2026 người thu thập kho cho biết mọi tài liệu đã lấy đều được quyền sử dụng; còn thiếu căn cứ, phạm vi chia sẻ và người ký xác nhận (`doc/huong-dan-duyet.md` mục 2).
 - [x] LLM qua API hay chạy nội bộ? **Nhóm chốt 28/12/2026:** chạy cục bộ, chatbot dùng Qwen3-4B-Instruct-2507, không dùng API LLM bên ngoài.
 - [ ] Tài liệu nào được phép dùng để **huấn luyện** (khác với quyền lập chỉ mục)?
 - [ ] MD-01, MD-02: nhiệm vụ huấn luyện là gì, bao nhiêu mẫu, ai duyệt mẫu, ai phụ trách, chạy trên máy nào?
