@@ -1,7 +1,7 @@
 {
   "readonly_dirs": ["Data"],
   "private_dirs": ["private"],
-  "heldout_files": ["evaluation/questions/test.jsonl"],
+  "heldout_files": ["evaluation/questions/test.jsonl", "evaluation/questions/test.md"],
   "protected_branches": ["main", "master", "develop"],
   "regenerable_dirs": [
     "__pycache__", ".pytest_cache", ".ruff_cache", ".mypy_cache",
