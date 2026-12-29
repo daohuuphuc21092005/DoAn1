@@ -135,7 +135,7 @@ python -m ruff format --check backend evaluation generation ingestion retrieval 
 | `ingestion/` | Trích chữ theo trang, OCR bản scan, chuyển tệp Word, lưu bản duyệt, chia đoạn, dựng và cập nhật kho |
 | `retrieval/` | Định dạng kho, quy tắc quyền, BM25, encoder, FAISS, gộp kết quả |
 | `generation/` | Prompt, gọi mô hình cục bộ, kiểm tra trích dẫn và số liệu, xếp trạng thái câu trả lời |
-| `evaluation/` | Phép thử nhanh so các cách tìm: `python -m evaluation.pilot`; đo việc nhận ra câu ngoài phạm vi: `python -m evaluation.scope`; hỏi thử và lưu câu trả lời để chấm: `python -m evaluation.answers --kind regulation` (`--kind table` là các câu về bảng quy đổi giờ chuẩn, tự đối chiếu con số) |
+| `evaluation/` | Bộ câu hỏi dev và test không có trong kho công khai này. Phép thử nhanh so các cách tìm: `python -m evaluation.pilot`; đo việc nhận ra câu ngoài phạm vi: `python -m evaluation.scope`; hỏi thử và lưu câu trả lời để chấm: `python -m evaluation.answers --kind regulation` (`--kind table` là các câu về bảng quy đổi giờ chuẩn, tự đối chiếu con số) |
 | `backend/app/` | API FastAPI |
 | `frontend/`, `assets/` | Giao diện tĩnh |
 | `tests/` | Test, dùng PDF tự tạo |

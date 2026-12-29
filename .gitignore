@@ -18,6 +18,9 @@ service-account*.json
 /private/
 /evaluation/questions/test.jsonl
 /evaluation/questions/test.md
+# Kho công khai: bộ dev có đáp án và trích đoạn tài liệu, chỉ giữ trong nhóm
+/evaluation/questions/dev.jsonl
+/evaluation/questions/dev.md
 
 # Dữ liệu xử lý, chỉ mục, sao lưu
 /artifacts/
