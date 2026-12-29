@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Hướng dẫn cho mọi công cụ lập trình AI (Codex, Claude Code, Cursor, Copilot...) làm việc trong repo này. Riêng Claude Code đọc `CLAUDE.md` và `.claude/rules/`; khi sửa một quy tắc chung, cập nhật cả hai file.
+Hướng dẫn cho mọi công cụ lập trình AI (Claude Code, Cursor, Copilot...) làm việc trong repo này. Riêng Claude Code đọc `CLAUDE.md` và `.claude/rules/`; khi sửa một quy tắc chung, cập nhật cả hai file.
 
 ## Dự án
 

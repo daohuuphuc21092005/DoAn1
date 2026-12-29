@@ -77,7 +77,7 @@ Chỉ nạp khi Claude mở file liên quan (danh sách `paths` ở đầu mỗi
 
 `paths` viết theo cấu trúc dự kiến ở `doc/architecture.md` mục 9 (`backend/`, `ingestion/`, `training/`...). Các thư mục này chưa tồn tại. Đặt tên khác thì sửa `paths` cho khớp, nếu không quy tắc sẽ không nạp.
 
-`CLAUDE.md` là phần tóm tắt mà Claude Code đọc mỗi phiên. `AGENTS.md` dành cho công cụ khác như Codex. Đổi quy tắc chung thì sửa cả hai; quy tắc chi tiết chỉ sửa ở `rules/`.
+`CLAUDE.md` là phần tóm tắt mà Claude Code đọc mỗi phiên. `AGENTS.md` dành cho công cụ khác như Cursor, Copilot. Đổi quy tắc chung thì sửa cả hai; quy tắc chi tiết chỉ sửa ở `rules/`.
 
 ## 6. Làm việc nhóm 5 người
 

@@ -13,6 +13,6 @@ Cần một kế hoạch người dùng đã duyệt trong hội thoại này ho
 2. Theo skill `structured-vibe-coding`, làm từng phần nhỏ. Hành vi kiểm chứng được thì viết test trước (`test-driven-development`).
 3. Sau mỗi phần chạy test liên quan và xem kết quả trước khi sang phần sau. Hai lần cùng hướng vẫn hỏng thì dừng và báo.
 4. Phát hiện cần làm khác kế hoạch: nêu ra, chờ đồng ý.
-5. Cuối cùng đối chiếu `.Codex/rules/definition-of-done.md`. Chỉ đánh `[x]` trong `doc/plan.md` khi "Xong khi" đã đạt thật.
+5. Cuối cùng đối chiếu `.claude/rules/definition-of-done.md`. Chỉ đánh `[x]` trong `doc/plan.md` khi "Xong khi" đã đạt thật.
 
 Không commit. Báo cáo: đã làm, lệnh đã chạy và kết quả, phần chưa kiểm tra.

@@ -33,6 +33,6 @@ Trên Windows, `/Data/` cũng khớp `data/`. Đừng đặt mã nguồn hay c�
 ## Quy ước
 
 - Mỗi đầu việc một branch: `feature/w4-bm25`, `fix/...`, `docs/...`, `test/...`, `refactor/...`; vào `main` qua pull request. Tag `M1`…`M8` ở mỗi mốc; cấu hình đóng băng ở tuần 10 bắt buộc có tag.
-- Conventional Commits, phần mô tả bằng tiếng Việt: `feat(retrieval): thêm lọc quyền cho BM25`. Loại hợp lệ nằm trong `.Codex/hooks/policy.json`; hook `git_guard` kiểm tra tiêu đề. Một commit một mục đích.
+- Conventional Commits, phần mô tả bằng tiếng Việt: `feat(retrieval): thêm lọc quyền cho BM25`. Loại hợp lệ nằm trong `.claude/hooks/policy.json`; hook `git_guard` kiểm tra tiêu đề. Một commit một mục đích.
 - Trước commit, chạy các bước trong `continuous-validation`.
 - Kiểm tra không có khóa dịch vụ, nội dung tài liệu, câu hỏi test. Remote nằm trên GitHub; đã push thì coi như đã công bố, kể cả khi xóa sau đó.

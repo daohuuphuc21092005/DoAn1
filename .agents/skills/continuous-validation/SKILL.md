@@ -18,7 +18,7 @@ Chỉ nói "xong" cho điều đã chạy và đã xem kết quả. Lệnh cụ 
 | Quyền, cache, API | Toàn bộ test phân quyền; ca thu hồi quyền |
 | Schema database | Migration trên database trống và trên bản có dữ liệu |
 | Giao diện | Mở thật trên màn hình máy tính và điện thoại; mở đúng trang PDF |
-| Hook, `policy.json`, settings | `python -m unittest discover -s .Codex/hooks/tests` |
+| Hook, `policy.json`, settings | `python -m unittest discover -s .claude/hooks/tests` |
 | Câu hỏi đánh giá | Script `rag-evaluation/scripts/validate_questions.py` |
 | Tài liệu trong `Data/` | Script `data-quality-validation/scripts/inventory.py` |
 
